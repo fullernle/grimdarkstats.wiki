@@ -1,0 +1,1 @@
+Grimdark stats's goal is to utilize the fantastic data collected over at 40kstats.com and provide players with a better visualization of the Warhammer 40k tournament scene. It takes all the raw data and provides an interactive experience that allows players to delve deeper into how their faction is doing competitively. 
