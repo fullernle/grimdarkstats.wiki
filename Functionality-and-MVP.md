@@ -1,0 +1,4 @@
+- [ ] Instructions for Users
+- [ ] Have main visualization breaking down faction spread
+- [ ] Select visualization for each faction
+- [ ] Hover over charts to see more information.
